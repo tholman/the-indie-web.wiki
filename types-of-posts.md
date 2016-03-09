@@ -1,0 +1,9 @@
+type|description
+---|---
+Talk|hearing someone who knows what he's talking about is cool
+Resource|useful for your own experiments
+Coding|really about the nitty-gritty code
+CodePen|a CodePen embed
+Typography|this one's really about letters
+CSS Madness|you can do some nice things without using scripts too
+Beautiful|this is just :heart_eyes: 
