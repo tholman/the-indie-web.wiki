@@ -1,12 +1,12 @@
 Every post starts with a front matter containing some useful and required metadata.
 
-**Example**
+**Example:**
 
 ```yml
 ---
 layout: post
 title: pixels
-url: http://essenmitsosse.de/pixel/
+link: http://essenmitsosse.de/pixel
 date: 2016-03-09 20:10
 image: pixels.gif
 authorName: Haroen Viaene
@@ -14,4 +14,13 @@ authorGithub: Haroenv
 authoerUrl: https://haroen.me
 type: Beautiful
 ---
+```
+You can also embed CodePens, Youtube videos, and Vimeo videos.
+
+**Examples:**
+
+```yml
+codepen-slug: PwLXXP #(The characters in the pen's link)
+youtube-id: UAHDs83-YTc #(The characters in the video's link)
+vimeo-id: 158050352 #(The numbers in the video's link)
 ```
