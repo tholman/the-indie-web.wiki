@@ -1,6 +1,6 @@
+Every post starts with a front matter containing some useful and required metadata.
 
-
-This is an example front matter:
+**Example**
 
 ```yml
 ---
