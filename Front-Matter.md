@@ -1,4 +1,6 @@
-This is an example frontmatter:
+
+
+This is an example front matter:
 
 ```yml
 ---
