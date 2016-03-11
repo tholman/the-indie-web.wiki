@@ -1,3 +1,5 @@
+When writing a post, you should pick one of these types matching the website you are writing about:
+
 type|description
 ---|---
 Talk|hearing someone who knows what he's talking about is cool
