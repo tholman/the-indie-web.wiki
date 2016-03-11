@@ -5,13 +5,13 @@ Every post starts with a front matter containing some useful and required metada
 ```yml
 ---
 layout: post
-title: pixels
-link: http://essenmitsosse.de/pixel
+title: Example
+link: http://example.com/example
 date: 2016-03-09 20:10
-image: pixels.gif
-authorName: Haroen Viaene
-authorGithub: Haroenv
-authoerUrl: https://haroen.me
+image: example.png
+authorName: Example Name
+authorGithub: Example
+authoerUrl: https://example.com
 type: Beautiful
 ---
 ```
