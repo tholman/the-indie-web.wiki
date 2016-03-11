@@ -8,4 +8,6 @@ Coding|really about the nitty-gritty code
 CodePen|a CodePen embed
 Typography|this one's really about letters
 CSS Madness|you can do some nice things without using scripts too
-Beautiful|this is just :heart_eyes: 
+Beautiful|this is just :heart_eyes:
+
+Declare the post's type in its [front matter](https://github.com/tholman/inspiring-online/wiki/Front-Matter).
