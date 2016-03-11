@@ -1,1 +1,3 @@
-Welcome to the inspiring-online wiki!
+# Inspiring Online
+
+Welcome to the Inspiring Online Wiki!
