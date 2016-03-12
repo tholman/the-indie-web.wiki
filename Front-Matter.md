@@ -1,6 +1,6 @@
 Every post starts with a front matter containing some useful and required metadata.
 
-**Example:**
+Example:
 
 ```yml
 ---
@@ -15,9 +15,12 @@ authorGithub: John
 authorUrl: https://johnswebsite.com
 ---
 ```
+
+You can find more information about `type` [here](https://github.com/tholman/inspiring-online/wiki/Types-of-Posts).
+
 You can also embed CodePens, YouTube videos, and Vimeo videos.
 
-**Examples:**
+Examples:
 
 ```yml
 codepen-slug: PwLXXP # the characters in the pen's link
