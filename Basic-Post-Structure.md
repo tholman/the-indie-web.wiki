@@ -1,6 +1,6 @@
 All posts have a similar structure and are written in [Markdown](https://guides.github.com/features/mastering-markdown):
 
-#### 1. Front matter
+#### 1. Front Matter
 
 At the top of the post is the front matter. Get details about it [here](https://github.com/tholman/inspiring-online/wiki/Front-Matter).
 
