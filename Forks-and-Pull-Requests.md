@@ -2,7 +2,7 @@
 
 Let's say you've made some changes and you want to see them on the site.
 
-1. Fork [tholman/inspiring-online](https://github.com/tholman/inspiring-online).
+1. Fork [tholman/inspiring-online](https://github.com/tholman/inspiring-online)
 1. Commit your changes to the fork
 2. Push your changes
 3. Make a pull request from your fork's repository page or within a GitHub app
@@ -59,13 +59,13 @@ username.github.io/inspiring-online
 
 If you go view your fork right now you'll see something that looks almost nothing like the actual site. This is because of the way assets are linked and the way GitHub Pages works. To overcome this, you need to go into `_config.yml`.
 
-Turn
+Turn:
 
 ```
 baseurl: '/'
 ```
 
-into
+Into:
 
 ```
 baseurl: '/inspiring-online/'
