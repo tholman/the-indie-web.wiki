@@ -38,11 +38,18 @@ git pull upstream gh-pages
 
 (Again, use the name you set the remote to if you didn't use `upstream`.)
 
+You can then make changes to the newest code. Or, more likely, you want to put the new code into your remote forked repository:
+
+```
+git push
+```
+
 And there you go! From now on, if you want to pull changes from the main repository into your forked one you just need to type:
 
 ```
 git fetch upstream
 git pull upstream gh-pages
+git push
 ```
 
 (You remember what to do with `upstream`, right?)
