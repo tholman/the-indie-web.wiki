@@ -52,6 +52,12 @@ git pull upstream gh-pages
 git push
 ```
 
+or (if you want to get really fancy)
+
+```bash
+git fetch upstream && git pull upstream gh-pages && git push
+```
+
 (You remember what to do with `upstream`, right?)
 
 #### Showing changes on a fork
