@@ -6,7 +6,7 @@ At the top of the post is the front matter. Get details about it [here](https://
 
 #### 2. Introduction
 
-Start your post with a topic sentence, which is written in *italic letters* (e.g. `_This is a nice topic sentence._`).
+Start your post with a topic sentence, which is written in *italic letters*. (e.g. `_This is a nice topic sentence._`)
 
 #### 3. Content
 
