@@ -8,7 +8,7 @@ At the top of the post is the front matter. Get details about it [here](https://
 
 Start your post with a summary of the website, which is written in *italic letters*. (e.g. `_This is a nice blurb._`)
 
-#### 4. Footer
+#### 3. Footer
 
 The footer looks like this: `By [Creator](https://creatorswebsite.com)`
 
