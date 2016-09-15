@@ -15,9 +15,12 @@ authorGithub: John
 authorUrl: https://johnswebsite.com
 imgWidth: 123
 imgHeight: 456
+isGone: true
 ---
 ```
 
 You can find more information about `type` [here](https://github.com/tholman/inspiring-online/wiki/Types-of-Posts).
 
 Make sure to enter the image's dimensions so that it can be scaled correctly.
+
+If a post's site no longer exists/works, don't delete it. Use 'isGone: true' to grey it out. 
