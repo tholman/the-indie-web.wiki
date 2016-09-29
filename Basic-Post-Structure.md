@@ -1,18 +1,8 @@
 All posts have a similar structure and are written in [Markdown](https://guides.github.com/features/mastering-markdown):
 
-#### 1. File Name
+#### 1. Post's File Name
 
-The format for naming your post is very simple. The first part is the date; it's formatted like this: `2016-12-31-` After that there's the title of your post with some slight changes:
-
-1. Capital letters should be downcased
-2. Any spaces should be replaced with dashes
-3. Any other non-[alphanumeric characters](https://en.wikipedia.org/wiki/Alphanumeric) other than periods should be removed
-
-The last thing you need is the file extension which should be `.md` for Markdown
-
-If the post's title is "#ThisIs an Example!?!? that's.cool" the file name should be this: 
-
-`2016-12-31-thisis-an-example-thats.cool.md`
+Each post's file needs to be named according to a set scheme. Check out [this page](https://github.com/tholman/inspiring-online/wiki/Post-File-Name) for more details.
 
 #### 2. Front Matter
 
