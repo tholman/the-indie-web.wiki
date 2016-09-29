@@ -6,11 +6,12 @@ The format for naming your post is very simple. The first part is the date; it's
 
 1. It shouldn't have any capital letters
 2. Any spaces should be replaced with dashes
-3. Any other non-[alphanumeric characters](https://en.wikipedia.org/wiki/Alphanumeric) should be removed
+3. Any other non-[alphanumeric characters](https://en.wikipedia.org/wiki/Alphanumeric) other than periods should be removed
 
 The last thing you need is the file extension which should be `.md` for Markdown
 
-If the post's title is `#ThisIs an Example!?!?` the file name should be this: `2016-12-31-thisis-an-example.md`
+If the post's title is `#ThisIs an Example!?!? that's.cool` the file name should be this: 
+`2016-12-31-thisis-an-example-thats.cool.md`
 
 #### 2. Front Matter
 
