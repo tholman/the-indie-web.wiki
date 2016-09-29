@@ -4,7 +4,7 @@ All posts have a similar structure and are written in [Markdown](https://guides.
 
 The format for naming your post is very simple. The first part is the date; it's formatted like this: `2016-12-31-` After that there's the title of your post with some slight changes:
 
-1. It shouldn't have any capital letters
+1. Capital letters should be downcased
 2. Any spaces should be replaced with dashes
 3. Any other non-[alphanumeric characters](https://en.wikipedia.org/wiki/Alphanumeric) other than periods should be removed
 
