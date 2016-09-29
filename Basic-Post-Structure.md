@@ -1,6 +1,6 @@
 All posts have a similar structure and are written in [Markdown](https://guides.github.com/features/mastering-markdown):
 
-#### 1. Post/File Name
+#### 1. File Name
 
 The format for naming your post is very simple. The first part is the date; it's formatted like this: `2016-12-31-` After that there's the title of your post with some slight changes:
 
