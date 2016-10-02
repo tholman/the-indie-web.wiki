@@ -20,6 +20,6 @@ The footer looks like this: `[Website](http://website.com) - by [Creator](https:
 ***
 
 
-If you don't want to manually type out the entire post's structure, [@tholman](https://github.com/tholman) has created [a gist](https://gist.github.com/tholman/6bc63a150f218bd3b001c6c8ad70e80e) that, when run, it takes you through the steps of writing a post. You'll need to make a fork of it and change some of the presets so that it'll work for you and your file structure.
+If you don't want to manually type out the entire post's structure, [@TJScalzo](https://github.com/TJScalzo) has modified [a gist](https://gist.github.com/TJScalzo/86b139d3865b102e5d358e36b54b4a25) by [@tholman](https://github.com/tholman) that, when run, it takes you through the steps of writing a post. You'll need to make a fork of it and change some of the presets so that it'll work for you and your file structure.
 
 Other than that, if you have any problems, remember that you can always find help on [Gitter](https://gitter.im/tholman/inspiring-online?utm_source=share-link&utm_medium=link&utm_campaign=share-link).
