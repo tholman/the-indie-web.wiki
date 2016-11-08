@@ -15,7 +15,7 @@ authorGithub: John
 authorUrl: https://johnswebsite.com
 imgWidth: 123
 imgHeight: 456
-isGone: true
+siteDown: true
 ---
 ```
 
