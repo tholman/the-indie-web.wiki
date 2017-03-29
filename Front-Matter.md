@@ -23,4 +23,4 @@ You can find more information about `type` [here](https://github.com/tholman/ins
 
 Make sure to enter the image's dimensions so that it can be scaled correctly.
 
-If a post's site no longer exists/works, don't delete it. Use 'isGone: true' to grey it out. 
+If a post's site no longer exists/works, don't delete it. Use 'siteDown: true' to gray it out. 
