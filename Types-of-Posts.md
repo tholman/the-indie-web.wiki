@@ -5,7 +5,7 @@ Types|Descriptions
 Talk|A podcast or video where an interesting topic is talked about
 Coding|The nitty-gritty of code
 Beautiful|Just makes you go :heart_eyes:
-CodePen|A well-made CodePen (use `codepen-slug:` to embed it)
+CodePen|A well-made Pen or Post from CodePen
 Resource|Provides valuable information for doing coding, writing, learning, etc.
 Inspiration|Inspires you to do something new or interesting
 Typography|Elegant designs that involve or center around text
