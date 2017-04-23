@@ -1,8 +1,8 @@
 All posts have a similar structure and are written in [Markdown](https://guides.github.com/features/mastering-markdown):
 
-#### 1. Post's File Name
+#### 1. Post's Filename
 
-Each post's file needs to be named according to a set scheme. Check out [this page](https://github.com/tholman/inspiring-online/wiki/Post-File-Name) for more details.
+Each post's file needs to be named according to a set pattern. Check out [this page](https://github.com/tholman/inspiring-online/wiki/Post-Filename) for more details.
 
 #### 2. Front Matter
 
