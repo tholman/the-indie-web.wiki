@@ -75,7 +75,7 @@ If you go view your fork right now you'll see something that looks almost nothin
 Turn:
 
 ```
-baseurl: '/'
+baseurl: ''
 ```
 
 Into:
@@ -84,4 +84,4 @@ Into:
 baseurl: '/inspiring-online/'
 ```
 
-This will make all of the assets link properly and you can then correctly view and show off your changes on your fork. The only thing you need to remember is to change it back to `baseurl: '/'` before creating/merging a pull request.
+This will make all of the assets link properly and you can then correctly view and show off your changes on your fork. The only thing you need to remember is to change it back to `baseurl: ''` before creating/merging a pull request.
